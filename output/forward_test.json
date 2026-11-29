@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:53:27+00:00",
+ "updated": "2026-11-29T00:30:30+00:00",
  "stats": {
   "n": 11,
   "status": "UNVERIFIABLE",
@@ -105,9 +105,9 @@
  },
  "counts": {
   "CLOSED": 11,
-  "OPEN": 0,
-  "WAITING": 2,
-  "CANCELLED": 21
+  "OPEN": 1,
+  "WAITING": 0,
+  "CANCELLED": 23
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -731,12 +731,12 @@
    "tp1": 58792.37,
    "tp2": 58581.019,
    "score": 7.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "pending kedaluwarsa"
   },
   {
    "signal_id": "2e9ebcd85343",
@@ -750,10 +750,29 @@
    "tp1": 1634.03,
    "tp2": 1628.09225,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
+   "exit_time": null,
+   "reason": "pending kedaluwarsa"
+  },
+  {
+   "signal_id": "916b364e1df3",
+   "asof": "2026-11-29T00:27:44+00:00",
+   "symbol": "LTC/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "15m",
+   "entry": 43.74,
+   "stop": 44.04618,
+   "tp1": 43.36,
+   "tp2": 39.62,
+   "score": 6.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1429,
+   "fill_time": "2026-11-29 00:27:44+00:00",
    "exit_time": null,
    "reason": ""
   }

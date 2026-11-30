@@ -1,27 +1,27 @@
 {
- "updated": "2026-11-30T00:02:10+00:00",
+ "updated": "2026-11-30T07:58:58+00:00",
  "stats": {
-  "n": 15,
+  "n": 18,
   "status": "UNVERIFIABLE",
   "wins": 6,
-  "losses": 9,
-  "win_rate": 0.4,
-  "avg_r": 0.2530600000000001,
-  "std_r": 1.804400234268598,
-  "total_r": 3.7959000000000014,
-  "profit_factor": 1.3794951262184454,
-  "sqn": 0.5431706042692492,
-  "ci_low": -0.660092508809432,
-  "ci_high": 1.1662125088094322,
-  "max_drawdown_r": 5.916599999999999,
-  "weeks": 0.8360763888888889,
+  "losses": 12,
+  "win_rate": 0.3333333333333333,
+  "avg_r": 0.020399999999999974,
+  "std_r": 1.7227509409969517,
+  "total_r": 0.3671999999999995,
+  "profit_factor": 1.0273393293227706,
+  "sqn": 0.05023933985904376,
+  "ci_low": -0.7754703301473077,
+  "ci_high": 0.8162703301473077,
+  "max_drawdown_r": 9.345299999999998,
+  "weeks": 0.8735515873015873,
   "best_r": 4.0328,
   "worst_r": -1.1429,
   "readiness": {
    "trades": false,
    "weeks": false,
    "ci_lower_positive": false,
-   "profit_factor": true
+   "profit_factor": false
   },
   "targets": {
    "min_trades": 150,
@@ -38,11 +38,11 @@
    "total_r": 6.081700000000001
   },
   "breakout_retest": {
-   "n": 2,
+   "n": 5,
    "win_rate": 0.0,
    "avg_r": -1.1429,
    "profit_factor": 0.0,
-   "total_r": -2.2858
+   "total_r": -5.7145
   }
  },
  "by_symbol": {
@@ -136,12 +136,33 @@
    "avg_r": -1.1429,
    "profit_factor": 0.0,
    "total_r": -1.1429
+  },
+  "NEAR/USDT": {
+   "n": 1,
+   "win_rate": 0.0,
+   "avg_r": -1.1429,
+   "profit_factor": 0.0,
+   "total_r": -1.1429
+  },
+  "UNI/USDT": {
+   "n": 1,
+   "win_rate": 0.0,
+   "avg_r": -1.1429,
+   "profit_factor": 0.0,
+   "total_r": -1.1429
+  },
+  "ONDO/USDT": {
+   "n": 1,
+   "win_rate": 0.0,
+   "avg_r": -1.1429,
+   "profit_factor": 0.0,
+   "total_r": -1.1429
   }
  },
  "counts": {
-  "CLOSED": 15,
-  "OPEN": 2,
-  "WAITING": 3,
+  "CLOSED": 18,
+  "OPEN": 3,
+  "WAITING": 0,
   "CANCELLED": 25
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -918,10 +939,10 @@
    "tp1": 58764.06,
    "tp2": 58237.0,
    "score": 10.0,
-   "status": "WAITING",
+   "status": "OPEN",
    "outcome": "",
-   "r": null,
-   "fill_time": null,
+   "r": 0.9293,
+   "fill_time": "2026-11-30 01:15:00+00:00",
    "exit_time": null,
    "reason": ""
   },
@@ -937,11 +958,11 @@
    "tp1": 2.872,
    "tp2": 2.861731,
    "score": 7.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1429,
+   "fill_time": "2026-11-30 00:00:00+00:00",
+   "exit_time": "2026-11-30 00:00:00+00:00",
    "reason": ""
   },
   {
@@ -956,11 +977,11 @@
    "tp1": 4.55,
    "tp2": 4.516,
    "score": 8.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": -0.1429,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1429,
    "fill_time": "2026-11-29 23:58:36+00:00",
-   "exit_time": null,
+   "exit_time": "2026-11-30 00:00:00+00:00",
    "reason": ""
   },
   {
@@ -975,10 +996,10 @@
    "tp1": 42.76,
    "tp2": 39.62,
    "score": 7.0,
-   "status": "WAITING",
+   "status": "OPEN",
    "outcome": "",
-   "r": null,
-   "fill_time": null,
+   "r": 0.1514,
+   "fill_time": "2026-11-30 00:00:00+00:00",
    "exit_time": null,
    "reason": ""
   },
@@ -994,10 +1015,29 @@
    "tp1": 0.271,
    "tp2": 0.2700305,
    "score": 7.0,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1429,
+   "fill_time": "2026-11-29 23:58:36+00:00",
+   "exit_time": "2026-11-30 01:15:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "d19566517f7e",
+   "asof": "2026-11-30T07:56:07+00:00",
+   "symbol": "ZEC/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 761.29,
+   "stop": 772.4023624894199,
+   "tp1": 737.535,
+   "tp2": 710.53,
+   "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.1429,
-   "fill_time": "2026-11-29 23:58:36+00:00",
+   "r": -0.0685,
+   "fill_time": "2026-11-30 07:56:07+00:00",
    "exit_time": null,
    "reason": ""
   }

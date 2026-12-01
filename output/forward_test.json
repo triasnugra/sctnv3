@@ -1,18 +1,18 @@
 {
- "updated": "2026-11-30T21:17:10+00:00",
+ "updated": "2026-12-01T10:44:54+00:00",
  "stats": {
-  "n": 20,
+  "n": 21,
   "status": "UNVERIFIABLE",
-  "wins": 7,
+  "wins": 8,
   "losses": 13,
-  "win_rate": 0.35,
-  "avg_r": 0.08586499999999998,
-  "std_r": 1.736680996757896,
-  "total_r": 1.7172999999999996,
-  "profit_factor": 1.1184369331779276,
-  "sqn": 0.22111139264660867,
-  "ci_low": -0.6752690057406184,
-  "ci_high": 0.8469990057406184,
+  "win_rate": 0.38095238095238093,
+  "avg_r": 0.16457619047619043,
+  "std_r": 1.730711507416751,
+  "total_r": 3.4560999999999993,
+  "profit_factor": 1.2383566556549441,
+  "sqn": 0.4357646246717927,
+  "ci_low": -0.5756613484848591,
+  "ci_high": 0.9048137294372399,
   "max_drawdown_r": 9.345299999999998,
   "weeks": 0.9209242724867724,
   "best_r": 4.0328,
@@ -21,7 +21,7 @@
    "trades": false,
    "weeks": false,
    "ci_lower_positive": false,
-   "profit_factor": false
+   "profit_factor": true
   },
   "targets": {
    "min_trades": 150,
@@ -38,11 +38,11 @@
    "total_r": 7.431800000000001
   },
   "breakout_retest": {
-   "n": 5,
-   "win_rate": 0.0,
-   "avg_r": -1.1429,
-   "profit_factor": 0.0,
-   "total_r": -5.7145
+   "n": 6,
+   "win_rate": 0.16666666666666666,
+   "avg_r": -0.6626166666666667,
+   "profit_factor": 0.3042785895528917,
+   "total_r": -3.9757000000000002
   }
  },
  "by_symbol": {
@@ -110,11 +110,11 @@
    "total_r": -1.1429
   },
   "LTC/USDT": {
-   "n": 1,
-   "win_rate": 0.0,
-   "avg_r": -1.1429,
-   "profit_factor": 0.0,
-   "total_r": -1.1429
+   "n": 2,
+   "win_rate": 0.5,
+   "avg_r": 0.29794999999999994,
+   "profit_factor": 1.5213929477644588,
+   "total_r": 0.5958999999999999
   },
   "OP/USDT": {
    "n": 1,
@@ -167,9 +167,9 @@
   }
  },
  "counts": {
-  "CLOSED": 20,
+  "CLOSED": 21,
   "OPEN": 1,
-  "WAITING": 0,
+  "WAITING": 4,
   "CANCELLED": 25
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -1022,12 +1022,12 @@
    "tp1": 42.76,
    "tp2": 39.62,
    "score": 7.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": 2.0741,
+   "status": "CLOSED",
+   "outcome": "TP1_BE",
+   "r": 1.7388,
    "fill_time": "2026-11-30 00:00:00+00:00",
-   "exit_time": null,
-   "reason": "TP1 tercapai, sisa berjalan"
+   "exit_time": "2026-11-30 22:00:00+00:00",
+   "reason": ""
   },
   {
    "signal_id": "d19566517f7e",
@@ -1046,6 +1046,101 @@
    "r": -1.0685,
    "fill_time": "2026-11-30 07:56:07+00:00",
    "exit_time": "2026-11-30 10:45:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "cda23192bd79",
+   "asof": "2026-12-01T10:42:12+00:00",
+   "symbol": "LTC/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 44.13,
+   "stop": 44.48272016817602,
+   "tp1": 43.575,
+   "tp2": 43.22,
+   "score": 7.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "6f77d9491d55",
+   "asof": "2026-12-01T10:42:12+00:00",
+   "symbol": "ZEC/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 849.85,
+   "stop": 858.4016015119973,
+   "tp1": 835.51,
+   "tp2": 742.05,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "16506fba466c",
+   "asof": "2026-12-01T10:42:12+00:00",
+   "symbol": "TRX/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 0.293,
+   "stop": 0.295051,
+   "tp1": 0.285,
+   "tp2": 0.28397449999999996,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "692441fc3a87",
+   "asof": "2026-12-01T10:42:12+00:00",
+   "symbol": "DOGE/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.05972,
+   "stop": 0.06098442320753634,
+   "tp1": 0.057,
+   "tp2": 0.055926730377390994,
+   "score": 8.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "a08bac2cdb2a",
+   "asof": "2026-12-01T10:42:12+00:00",
+   "symbol": "GOOGLB/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 295.86,
+   "stop": 299.396217193455,
+   "tp1": 277.67,
+   "tp2": 275.90189140327254,
+   "score": 7.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.0837,
+   "fill_time": "2026-12-01 10:42:12+00:00",
+   "exit_time": null,
    "reason": ""
   }
  ]

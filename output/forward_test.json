@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:55:54+00:00",
+ "updated": "2026-12-04T23:51:34+00:00",
  "stats": {
   "n": 27,
   "status": "UNVERIFIABLE",
@@ -191,7 +191,7 @@
   "CLOSED": 27,
   "OPEN": 0,
   "WAITING": 2,
-  "CANCELLED": 35
+  "CANCELLED": 37
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -1385,12 +1385,12 @@
    "tp1": 39.76,
    "tp2": 37.43,
    "score": 7.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "7cc9684876be",
@@ -1404,6 +1404,44 @@
    "tp1": 0.616,
    "tp2": 0.6137747,
    "score": 6.0,
+   "status": "CANCELLED",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "231f6538e452",
+   "asof": "2026-12-04T23:48:40+00:00",
+   "symbol": "NEAR/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 3.142,
+   "stop": 3.172588851260563,
+   "tp1": 2.9,
+   "tp2": 2.8,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "e6795ee1e8a6",
+   "asof": "2026-12-04T23:48:40+00:00",
+   "symbol": "HYPE/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 63.55,
+   "stop": 64.37684785923294,
+   "tp1": 58.01,
+   "tp2": 57.59657607038353,
+   "score": 7.0,
    "status": "WAITING",
    "outcome": "",
    "r": null,

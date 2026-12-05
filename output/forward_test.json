@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-05T07:31:12+00:00",
+ "updated": "2026-12-05T17:05:52+00:00",
  "stats": {
-  "n": 27,
+  "n": 28,
   "status": "UNVERIFIABLE",
-  "wins": 12,
+  "wins": 13,
   "losses": 15,
-  "win_rate": 0.4444444444444444,
-  "avg_r": 0.4299740740740741,
-  "std_r": 1.8573259254995511,
-  "total_r": 11.609300000000001,
-  "profit_factor": 1.6958843839163684,
-  "sqn": 1.2029180210253738,
-  "ci_low": -0.27061330632514974,
-  "ci_high": 1.130561454473298,
+  "win_rate": 0.4642857142857143,
+  "avg_r": 0.5297321428571429,
+  "std_r": 1.8975092219662832,
+  "total_r": 14.832500000000001,
+  "profit_factor": 1.8890893614980693,
+  "sqn": 1.477241317462482,
+  "ci_low": -0.17311510879127934,
+  "ci_high": 1.232579394505565,
   "max_drawdown_r": 9.345299999999998,
-  "weeks": 1.4914252645502646,
+  "weeks": 1.6323842592592592,
   "best_r": 4.0328,
   "worst_r": -1.1429,
   "readiness": {
@@ -31,11 +31,11 @@
  },
  "by_trigger": {
   "deviation_reclaim": {
-   "n": 20,
-   "win_rate": 0.5,
-   "avg_r": 0.581365,
-   "profit_factor": 2.060082236992059,
-   "total_r": 11.6273
+   "n": 21,
+   "win_rate": 0.5238095238095238,
+   "avg_r": 0.7071666666666667,
+   "profit_factor": 2.353947284446997,
+   "total_r": 14.8505
   },
   "breakout_retest": {
    "n": 7,
@@ -138,11 +138,11 @@
    "total_r": -1.1429
   },
   "NEAR/USDT": {
-   "n": 1,
-   "win_rate": 0.0,
-   "avg_r": -1.1429,
-   "profit_factor": 0.0,
-   "total_r": -1.1429
+   "n": 2,
+   "win_rate": 0.5,
+   "avg_r": 1.04015,
+   "profit_factor": 2.820194242715898,
+   "total_r": 2.0803
   },
   "UNI/USDT": {
    "n": 1,
@@ -188,7 +188,7 @@
   }
  },
  "counts": {
-  "CLOSED": 27,
+  "CLOSED": 28,
   "OPEN": 0,
   "WAITING": 1,
   "CANCELLED": 39
@@ -1461,6 +1461,25 @@
    "tp1": 2.784,
    "tp2": 2.765294744609456,
    "score": 6.0,
+   "status": "CLOSED",
+   "outcome": "TP2",
+   "r": 3.2232,
+   "fill_time": "2026-12-05 07:30:00+00:00",
+   "exit_time": "2026-12-05 10:15:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "616e39bdc810",
+   "asof": "2026-12-05T17:03:01+00:00",
+   "symbol": "NEAR/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 2.9,
+   "stop": 2.935916230709014,
+   "tp1": 2.75,
+   "tp2": 2.536,
+   "score": 7.0,
    "status": "WAITING",
    "outcome": "",
    "r": null,

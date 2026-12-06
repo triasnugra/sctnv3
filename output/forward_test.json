@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:01:37+00:00",
+ "updated": "2026-12-06T23:16:26+00:00",
  "stats": {
   "n": 28,
   "status": "UNVERIFIABLE",
@@ -189,9 +189,9 @@
  },
  "counts": {
   "CLOSED": 28,
-  "OPEN": 0,
-  "WAITING": 2,
-  "CANCELLED": 40
+  "OPEN": 1,
+  "WAITING": 1,
+  "CANCELLED": 41
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -1499,10 +1499,10 @@
    "tp1": 791.01,
    "tp2": 742.05,
    "score": 8.0,
-   "status": "WAITING",
+   "status": "OPEN",
    "outcome": "",
-   "r": null,
-   "fill_time": null,
+   "r": 1.793,
+   "fill_time": "2026-12-06 17:00:00+00:00",
    "exit_time": null,
    "reason": ""
   },
@@ -1518,6 +1518,25 @@
    "tp1": 0.0502,
    "tp2": 0.050016915,
    "score": 7.0,
+   "status": "CANCELLED",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "2c570b500a70",
+   "asof": "2026-12-06T23:13:54+00:00",
+   "symbol": "HBAR/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.0502,
+   "stop": 0.05101319289373522,
+   "tp1": 0.04898021065939718,
+   "tp2": 0.047760421318794356,
+   "score": 6.0,
    "status": "WAITING",
    "outcome": "",
    "r": null,

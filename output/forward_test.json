@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-07T21:46:37+00:00",
+ "updated": "2026-12-08T07:36:30+00:00",
  "stats": {
-  "n": 30,
+  "n": 31,
   "status": "UNVERIFIABLE",
   "wins": 14,
-  "losses": 16,
-  "win_rate": 0.4666666666666667,
-  "avg_r": 0.6798033333333334,
-  "std_r": 2.1671783523000965,
-  "total_r": 20.3941,
-  "profit_factor": 2.149319507453013,
-  "sqn": 1.7181032651913026,
-  "ci_low": -0.09571148019853859,
-  "ci_high": 1.4553181468652054,
+  "losses": 17,
+  "win_rate": 0.45161290322580644,
+  "avg_r": 0.6221774193548387,
+  "std_r": 2.154773708568903,
+  "total_r": 19.2875,
+  "profit_factor": 2.0231498427147483,
+  "sqn": 1.6076571052753998,
+  "ci_low": -0.13635979478982974,
+  "ci_high": 1.3807146334995073,
   "max_drawdown_r": 9.345299999999998,
-  "weeks": 1.8691170634920635,
+  "weeks": 2.0030291005291003,
   "best_r": 6.6233,
   "worst_r": -1.1429,
   "readiness": {
@@ -31,11 +31,11 @@
  },
  "by_trigger": {
   "deviation_reclaim": {
-   "n": 23,
-   "win_rate": 0.5217391304347826,
-   "avg_r": 0.8874826086956523,
-   "profit_factor": 2.696766417290108,
-   "total_r": 20.412100000000002
+   "n": 24,
+   "win_rate": 0.5,
+   "avg_r": 0.8043958333333333,
+   "profit_factor": 2.469596394805353,
+   "total_r": 19.3055
   },
   "breakout_retest": {
    "n": 7,
@@ -159,11 +159,11 @@
    "total_r": -1.1429
   },
   "ZEC/USDT": {
-   "n": 3,
-   "win_rate": 0.3333333333333333,
-   "avg_r": 1.4851333333333336,
-   "profit_factor": 3.0551685963374697,
-   "total_r": 4.455400000000001
+   "n": 4,
+   "win_rate": 0.25,
+   "avg_r": 0.8372000000000002,
+   "profit_factor": 2.022690487097267,
+   "total_r": 3.3488000000000007
   },
   "GOOGLB/USDT": {
    "n": 1,
@@ -195,9 +195,9 @@
   }
  },
  "counts": {
-  "CLOSED": 30,
+  "CLOSED": 31,
   "OPEN": 0,
-  "WAITING": 1,
+  "WAITING": 0,
   "CANCELLED": 43
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -1601,11 +1601,11 @@
    "tp1": 722.42,
    "tp2": 718.9396646022094,
    "score": 6.0,
-   "status": "WAITING",
-   "outcome": "",
-   "r": null,
-   "fill_time": null,
-   "exit_time": null,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1066,
+   "fill_time": "2026-12-07 21:45:00+00:00",
+   "exit_time": "2026-12-07 22:00:00+00:00",
    "reason": ""
   }
  ]

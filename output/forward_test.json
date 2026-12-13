@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:01:10+00:00",
+ "updated": "2026-12-13T02:47:41+00:00",
  "stats": {
   "n": 43,
   "status": "UNVERIFIABLE",
@@ -2037,7 +2037,7 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 0.4033,
+   "r": -0.6742,
    "fill_time": "2026-12-10 09:24:50+00:00",
    "exit_time": null,
    "reason": ""
@@ -2056,7 +2056,7 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 1.0674,
+   "r": 1.0169,
    "fill_time": "2026-12-10 09:24:50+00:00",
    "exit_time": null,
    "reason": "TP1 tercapai, sisa berjalan"
@@ -2075,7 +2075,7 @@
    "score": 9.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 1.2944,
+   "r": 1.0571,
    "fill_time": "2026-12-10 09:24:50+00:00",
    "exit_time": null,
    "reason": "TP1 tercapai, sisa berjalan"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:51:27+00:00",
+ "updated": "2026-12-19T19:47:01+00:00",
  "stats": {
   "n": 67,
   "status": "UNVERIFIABLE",
@@ -260,7 +260,7 @@
  "counts": {
   "CLOSED": 67,
   "OPEN": 0,
-  "WAITING": 0,
+  "WAITING": 1,
   "CANCELLED": 68
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -2828,6 +2828,25 @@
    "r": -1.1429,
    "fill_time": "2026-12-19 04:56:07+00:00",
    "exit_time": "2026-12-19 07:00:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "d463fec0c009",
+   "asof": "2026-12-19T19:44:26+00:00",
+   "symbol": "XRP/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 0.7937,
+   "stop": 0.7992558999999999,
+   "tp1": 0.76205,
+   "tp2": 0.7393,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
    "reason": ""
   }
  ]

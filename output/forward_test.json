@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:59:23+00:00",
+ "updated": "2026-12-20T01:51:20+00:00",
  "stats": {
   "n": 67,
   "status": "UNVERIFIABLE",
@@ -259,7 +259,7 @@
  },
  "counts": {
   "CLOSED": 67,
-  "OPEN": 1,
+  "OPEN": 3,
   "WAITING": 0,
   "CANCELLED": 68
  },
@@ -2844,8 +2844,46 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.4308,
+   "r": 0.8291,
    "fill_time": "2026-12-19 21:00:00+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "fc0317e66e54",
+   "asof": "2026-12-20T01:48:03+00:00",
+   "symbol": "ZEC/USDT",
+   "direction": "SHORT",
+   "trigger": "fib_075",
+   "tf": "1h",
+   "entry": 669.8,
+   "stop": 693.3702174325222,
+   "tp1": 607.8,
+   "tp2": 596.0148912837388,
+   "score": 6.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.0284,
+   "fill_time": "2026-12-20 01:48:03+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "e99720e21e11",
+   "asof": "2026-12-20T01:48:03+00:00",
+   "symbol": "FET/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 0.0888,
+   "stop": 0.08948461763714786,
+   "tp1": 0.0801,
+   "tp2": 0.07975769118142607,
+   "score": 8.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1297,
+   "fill_time": "2026-12-20 01:48:03+00:00",
    "exit_time": null,
    "reason": ""
   }

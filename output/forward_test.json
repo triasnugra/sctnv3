@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:58:39+00:00",
+ "updated": "2026-12-21T22:32:16+00:00",
  "stats": {
   "n": 73,
   "status": "UNVERIFIABLE",
@@ -267,8 +267,8 @@
  "counts": {
   "CLOSED": 73,
   "OPEN": 2,
-  "WAITING": 2,
-  "CANCELLED": 72
+  "WAITING": 0,
+  "CANCELLED": 74
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -2927,7 +2927,7 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 3.6244,
+   "r": 2.8397,
    "fill_time": "2026-12-20 18:45:00+00:00",
    "exit_time": null,
    "reason": ""
@@ -2965,7 +2965,7 @@
    "score": 10.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 3.4861,
+   "r": 3.045,
    "fill_time": "2026-12-20 19:15:09+00:00",
    "exit_time": null,
    "reason": "TP1 tercapai, sisa berjalan"
@@ -3077,12 +3077,12 @@
    "tp1": 0.04763,
    "tp2": 0.04746,
    "score": 7.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "1388b0901215",
@@ -3096,12 +3096,12 @@
    "tp1": 0.00893,
    "tp2": 0.00889703,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   }
  ]
 }

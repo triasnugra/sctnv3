@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:32:16+00:00",
+ "updated": "2026-12-22T03:52:13+00:00",
  "stats": {
   "n": 73,
   "status": "UNVERIFIABLE",
@@ -266,7 +266,7 @@
  },
  "counts": {
   "CLOSED": 73,
-  "OPEN": 2,
+  "OPEN": 3,
   "WAITING": 0,
   "CANCELLED": 74
  },
@@ -2927,7 +2927,7 @@
    "score": 7.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 2.8397,
+   "r": 1.4946,
    "fill_time": "2026-12-20 18:45:00+00:00",
    "exit_time": null,
    "reason": ""
@@ -2965,7 +2965,7 @@
    "score": 10.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 3.045,
+   "r": 2.289,
    "fill_time": "2026-12-20 19:15:09+00:00",
    "exit_time": null,
    "reason": "TP1 tercapai, sisa berjalan"
@@ -3102,6 +3102,25 @@
    "fill_time": null,
    "exit_time": null,
    "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "6803cda9f4a6",
+   "asof": "2026-12-22T03:49:20+00:00",
+   "symbol": "BNB/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 446.5,
+   "stop": 449.6255,
+   "tp1": 434.865,
+   "tp2": 416.11,
+   "score": 7.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1429,
+   "fill_time": "2026-12-22 03:49:20+00:00",
+   "exit_time": null,
+   "reason": ""
   }
  ]
 }

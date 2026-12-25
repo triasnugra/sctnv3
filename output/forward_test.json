@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:41:24+00:00",
+ "updated": "2026-12-25T22:47:17+00:00",
  "stats": {
   "n": 95,
   "status": "UNVERIFIABLE",
@@ -294,9 +294,9 @@
  },
  "counts": {
   "CLOSED": 95,
-  "OPEN": 1,
-  "WAITING": 2,
-  "CANCELLED": 85
+  "OPEN": 2,
+  "WAITING": 0,
+  "CANCELLED": 87
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -3715,7 +3715,7 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 0.4754,
+   "r": 0.0199,
    "fill_time": "2026-12-24 22:15:00+00:00",
    "exit_time": null,
    "reason": ""
@@ -3751,12 +3751,12 @@
    "tp1": 0.129,
    "tp2": 0.1239,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "5d361299c222",
@@ -3770,10 +3770,29 @@
    "tp1": 4.492,
    "tp2": 4.407,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
+   "exit_time": null,
+   "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "0ddfde76be8b",
+   "asof": "2026-12-25T22:44:26+00:00",
+   "symbol": "ETH/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 1589.96,
+   "stop": 1607.28494,
+   "tp1": 1542.78,
+   "tp2": 1502.525,
+   "score": 6.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.0918,
+   "fill_time": "2026-12-25 22:44:26+00:00",
    "exit_time": null,
    "reason": ""
   }

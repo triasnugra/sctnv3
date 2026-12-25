@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:17:21+00:00",
+ "updated": "2026-12-25T17:41:24+00:00",
  "stats": {
   "n": 95,
   "status": "UNVERIFIABLE",
@@ -295,8 +295,8 @@
  "counts": {
   "CLOSED": 95,
   "OPEN": 1,
-  "WAITING": 1,
-  "CANCELLED": 84
+  "WAITING": 2,
+  "CANCELLED": 85
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -3683,25 +3683,6 @@
    "reason": ""
   },
   {
-   "signal_id": "97a9e759c1c2",
-   "asof": "2026-12-24T21:56:34+00:00",
-   "symbol": "SNDKB/USDT",
-   "direction": "SHORT",
-   "trigger": "breakout_retest",
-   "tf": "15m",
-   "entry": 87.8,
-   "stop": 88.4146,
-   "tp1": 86.64,
-   "tp2": 85.9562,
-   "score": 8.0,
-   "status": "OPEN",
-   "outcome": "",
-   "r": 0.4429,
-   "fill_time": "2026-12-24 22:15:00+00:00",
-   "exit_time": null,
-   "reason": ""
-  },
-  {
    "signal_id": "a1301c4779dc",
    "asof": "2026-12-24T21:56:34+00:00",
    "symbol": "SUI/USDT",
@@ -3721,6 +3702,25 @@
    "reason": ""
   },
   {
+   "signal_id": "97a9e759c1c2",
+   "asof": "2026-12-24T21:56:34+00:00",
+   "symbol": "SNDKB/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "15m",
+   "entry": 87.8,
+   "stop": 88.4146,
+   "tp1": 86.64,
+   "tp2": 85.9562,
+   "score": 8.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": 0.4754,
+   "fill_time": "2026-12-24 22:15:00+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
    "signal_id": "5a3e0f319370",
    "asof": "2026-12-25T10:14:12+00:00",
    "symbol": "HOME/USDT",
@@ -3731,6 +3731,44 @@
    "stop": 0.008106212378603199,
    "tp1": 0.0089,
    "tp2": 0.008946893810698402,
+   "score": 6.0,
+   "status": "CANCELLED",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "ec9bcc30ab4b",
+   "asof": "2026-12-25T17:38:05+00:00",
+   "symbol": "ADA/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 0.1325,
+   "stop": 0.1334275,
+   "tp1": 0.129,
+   "tp2": 0.1239,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "5d361299c222",
+   "asof": "2026-12-25T17:38:05+00:00",
+   "symbol": "UNI/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 4.557,
+   "stop": 4.5888990000000005,
+   "tp1": 4.492,
+   "tp2": 4.407,
    "score": 6.0,
    "status": "WAITING",
    "outcome": "",

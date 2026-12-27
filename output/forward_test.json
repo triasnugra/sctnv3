@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:03:35+00:00",
+ "updated": "2026-12-27T14:27:50+00:00",
  "stats": {
   "n": 96,
   "status": "UNVERIFIABLE",
@@ -294,8 +294,8 @@
  },
  "counts": {
   "CLOSED": 96,
-  "OPEN": 2,
-  "WAITING": 0,
+  "OPEN": 3,
+  "WAITING": 1,
   "CANCELLED": 88
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -3715,7 +3715,7 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 0.0361,
+   "r": 0.0849,
    "fill_time": "2026-12-24 22:15:00+00:00",
    "exit_time": null,
    "reason": ""
@@ -3791,7 +3791,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 0.3359,
+   "r": -0.31,
    "fill_time": "2026-12-25 22:44:26+00:00",
    "exit_time": null,
    "reason": ""
@@ -3833,6 +3833,44 @@
    "fill_time": null,
    "exit_time": null,
    "reason": "TP1 tercapai sebelum entry terisi"
+  },
+  {
+   "signal_id": "79014ee2208d",
+   "asof": "2026-12-27T14:25:51+00:00",
+   "symbol": "WLD/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "15m",
+   "entry": 0.253,
+   "stop": 0.2548008150546174,
+   "tp1": 0.2476,
+   "tp2": 0.2453,
+   "score": 6.0,
+   "status": "OPEN",
+   "outcome": "",
+   "r": -0.1405,
+   "fill_time": "2026-12-27 14:25:51+00:00",
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "a6c9ab5eae4a",
+   "asof": "2026-12-27T14:25:51+00:00",
+   "symbol": "INJ/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 5.106,
+   "stop": 5.141742,
+   "tp1": 5.0295000000000005,
+   "tp2": 4.759,
+   "score": 7.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
   }
  ]
 }

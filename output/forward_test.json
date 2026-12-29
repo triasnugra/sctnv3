@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:10:55+00:00",
+ "updated": "2026-12-29T17:09:42+00:00",
  "stats": {
   "n": 104,
   "status": "UNVERIFIABLE",
@@ -323,8 +323,8 @@
  "counts": {
   "CLOSED": 104,
   "OPEN": 3,
-  "WAITING": 2,
-  "CANCELLED": 95
+  "WAITING": 3,
+  "CANCELLED": 96
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -4123,7 +4123,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": 1.3458,
+   "r": 2.2604,
    "fill_time": "2026-12-29 00:58:28+00:00",
    "exit_time": null,
    "reason": ""
@@ -4142,7 +4142,7 @@
    "score": 8.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.033,
+   "r": -0.7192,
    "fill_time": "2026-12-29 08:07:35+00:00",
    "exit_time": null,
    "reason": ""
@@ -4161,7 +4161,7 @@
    "score": 6.0,
    "status": "OPEN",
    "outcome": "",
-   "r": -0.1429,
+   "r": 1.3801,
    "fill_time": "2026-12-29 08:07:35+00:00",
    "exit_time": null,
    "reason": ""
@@ -4178,12 +4178,12 @@
    "tp1": 0.0236,
    "tp2": 0.0272,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "ef67921e18c3",
@@ -4197,6 +4197,44 @@
    "tp1": 7.4,
    "tp2": 7.3729415000000005,
    "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "1fee61fbf6e1",
+   "asof": "2026-12-29T17:07:10+00:00",
+   "symbol": "BANK/USDT",
+   "direction": "LONG",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 0.021,
+   "stop": 0.02062345569836871,
+   "tp1": 0.0218,
+   "tp2": 0.0223,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "f9e6669905f4",
+   "asof": "2026-12-29T17:07:10+00:00",
+   "symbol": "SNDKB/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 88.34,
+   "stop": 88.99171597805811,
+   "tp1": 85.69,
+   "tp2": 82.15,
+   "score": 7.0,
    "status": "WAITING",
    "outcome": "",
    "r": null,

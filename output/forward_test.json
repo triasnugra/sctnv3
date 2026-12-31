@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-31T01:40:53+00:00",
+ "updated": "2026-12-31T09:17:29+00:00",
  "stats": {
-  "n": 116,
+  "n": 117,
   "status": "UNVERIFIABLE",
   "wins": 36,
-  "losses": 80,
-  "win_rate": 0.3103448275862069,
-  "avg_r": 0.06322758620689652,
-  "std_r": 2.175084896757354,
-  "total_r": 7.334399999999996,
-  "profit_factor": 1.0820643186258163,
-  "sqn": 0.31308292617823846,
-  "ci_low": -0.3325974767509153,
-  "ci_high": 0.4590526491647083,
-  "max_drawdown_r": 18.85930000000001,
-  "weeks": 5.282521494708995,
+  "losses": 81,
+  "win_rate": 0.3076923076923077,
+  "avg_r": 0.05291880341880338,
+  "std_r": 2.1685579498165013,
+  "total_r": 6.191499999999996,
+  "profit_factor": 1.0684017424408974,
+  "sqn": 0.2639562283943206,
+  "ci_low": -0.3400283732089346,
+  "ci_high": 0.4458659800465414,
+  "max_drawdown_r": 20.00220000000001,
+  "weeks": 5.311979166666666,
   "best_r": 12.7781,
   "worst_r": -1.1429,
   "readiness": {
@@ -31,11 +31,11 @@
  },
  "by_trigger": {
   "deviation_reclaim": {
-   "n": 79,
-   "win_rate": 0.34177215189873417,
-   "avg_r": 0.29276455696202525,
-   "profit_factor": 1.3999702552343007,
-   "total_r": 23.128399999999996
+   "n": 80,
+   "win_rate": 0.3375,
+   "avg_r": 0.27481875,
+   "profit_factor": 1.3728365457992615,
+   "total_r": 21.9855
   },
   "breakout_retest": {
    "n": 31,
@@ -250,11 +250,11 @@
    "total_r": -4.4651
   },
   "NVDAB/USDT": {
-   "n": 2,
-   "win_rate": 0.5,
-   "avg_r": 2.4429,
-   "profit_factor": 5.274914690699099,
-   "total_r": 4.8858
+   "n": 3,
+   "win_rate": 0.3333333333333333,
+   "avg_r": 1.2476333333333331,
+   "profit_factor": 2.6374573453495493,
+   "total_r": 3.7428999999999997
   },
   "FET/USDT": {
    "n": 3,
@@ -328,10 +328,10 @@
   }
  },
  "counts": {
-  "CLOSED": 116,
+  "CLOSED": 117,
   "OPEN": 1,
   "WAITING": 2,
-  "CANCELLED": 97
+  "CANCELLED": 99
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
  "trades": [
@@ -4394,12 +4394,12 @@
    "tp1": 68.896,
    "tp2": 69.81,
    "score": 6.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "ee2ea28e28d0",
@@ -4413,12 +4413,12 @@
    "tp1": 0.003727,
    "tp2": 0.003749,
    "score": 8.0,
-   "status": "WAITING",
+   "status": "CANCELLED",
    "outcome": "",
    "r": null,
    "fill_time": null,
    "exit_time": null,
-   "reason": ""
+   "reason": "TP1 tercapai sebelum entry terisi"
   },
   {
    "signal_id": "2c4f9f4b518b",
@@ -4432,10 +4432,67 @@
    "tp1": 135.4,
    "tp2": 133.70202999999998,
    "score": 8.0,
+   "status": "CLOSED",
+   "outcome": "LOSS",
+   "r": -1.1429,
+   "fill_time": "2026-12-31 01:37:57+00:00",
+   "exit_time": "2026-12-31 02:45:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "874ca21e0b1b",
+   "asof": "2026-12-31T09:15:01+00:00",
+   "symbol": "PUMP/USDT",
+   "direction": "LONG",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 0.00357,
+   "stop": 0.003539782332543549,
+   "tp1": 0.00366,
+   "tp2": 0.003675108833728225,
+   "score": 7.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "00a8256c254d",
+   "asof": "2026-12-31T09:15:01+00:00",
+   "symbol": "SOXLB/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "15m",
+   "entry": 35.02,
+   "stop": 35.26514,
+   "tp1": 34.15,
+   "tp2": 34.027429999999995,
+   "score": 6.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "baa14f4239d8",
+   "asof": "2026-12-31T09:15:01+00:00",
+   "symbol": "LINK/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "15m",
+   "entry": 7.736,
+   "stop": 7.790152,
+   "tp1": 7.4,
+   "tp2": 7.372924,
+   "score": 8.0,
    "status": "OPEN",
    "outcome": "",
    "r": -0.1429,
-   "fill_time": "2026-12-31 01:37:57+00:00",
+   "fill_time": "2026-12-31 09:15:01+00:00",
    "exit_time": null,
    "reason": ""
   }

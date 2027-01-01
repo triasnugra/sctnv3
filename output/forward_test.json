@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:35:15+00:00",
+ "updated": "2027-01-01T15:46:31+00:00",
  "stats": {
   "n": 118,
   "status": "UNVERIFIABLE",
@@ -330,7 +330,7 @@
  "counts": {
   "CLOSED": 118,
   "OPEN": 0,
-  "WAITING": 0,
+  "WAITING": 2,
   "CANCELLED": 101
  },
  "assumptions": "Simulasi konservatif (stop dulu bila ambigu), fee/slippage kasar, entry pending kedaluwarsa. Bukan hasil eksekusi nyata.",
@@ -4494,6 +4494,44 @@
    "r": -1.1429,
    "fill_time": "2026-12-31 09:15:01+00:00",
    "exit_time": "2026-12-31 12:30:00+00:00",
+   "reason": ""
+  },
+  {
+   "signal_id": "5884446af714",
+   "asof": "2027-01-01T15:43:55+00:00",
+   "symbol": "BTC/USDT",
+   "direction": "SHORT",
+   "trigger": "deviation_reclaim",
+   "tf": "1h",
+   "entry": 49442.39,
+   "stop": 49788.48673,
+   "tp1": 48611.0,
+   "tp2": 47676.34,
+   "score": 8.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
+   "reason": ""
+  },
+  {
+   "signal_id": "cc589192fb52",
+   "asof": "2027-01-01T15:43:55+00:00",
+   "symbol": "DOGE/USDT",
+   "direction": "SHORT",
+   "trigger": "breakout_retest",
+   "tf": "1h",
+   "entry": 0.04668,
+   "stop": 0.04700676,
+   "tp1": 0.04578,
+   "tp2": 0.04538,
+   "score": 8.0,
+   "status": "WAITING",
+   "outcome": "",
+   "r": null,
+   "fill_time": null,
+   "exit_time": null,
    "reason": ""
   }
  ]
